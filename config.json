@@ -1,0 +1,12 @@
+{
+  "mainBot": {
+    "model": "large",
+    "device": "cpu",
+    "threads": 4,
+    "audio": { "dir": "audio" },
+    "db": "db.sqlite3",
+    "token": "IGNORED_HERE",
+    "secondBot": { "address": "127.0.0.1", "port": 9000 },
+    "admin": ["123"]
+  }
+}
